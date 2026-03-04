@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfumería Elegante</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Perfumería Elegante</h1>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-badge" id="cartBadge">0</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero__content">
+                <h1>Bienvenido a Perfumería Elegante</h1>
+                <p>Descubre aromas únicos que realzan tu personalidad</p>
+                <a href="#catalog" class="btn">Explorar Catálogo</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="catalog" class="catalog">
+        <div class="container">
+            <h2 class="catalog__title">Nuestro Catálogo</h2>
+            <div class="catalog__grid">
+                <div class="product">
+                    <img src="https://via.placeholder.com/250x200?text=Perfume+Floral" alt="Perfume Floral" class="product__image">
+                    <div class="product__info">
+                        <h3 class="product__name">Perfume Floral</h3>
+                        <p class="product__price">$50</p>
+                        <button class="product__btn">Agregar al Carrito</button>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/250x200?text=Colonia+Citrica" alt="Colonia Cítrica" class="product__image">
+                    <div class="product__info">
+                        <h3 class="product__name">Colonia Cítrica</h3>
+                        <p class="product__price">$40</p>
+                        <button class="product__btn">Agregar al Carrito</button>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/250x200?text=Eau+de+Toilette" alt="Eau de Toilette" class="product__image">
+                    <div class="product__info">
+                        <h3 class="product__name">Eau de Toilette</h3>
+                        <p class="product__price">$60</p>
+                        <button class="product__btn">Agregar al Carrito</button>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/250x200?text=Perfume+Oriental" alt="Perfume Oriental" class="product__image">
+                    <div class="product__info">
+                        <h3 class="product__name">Perfume Oriental</h3>
+                        <p class="product__price">$70</p>
+                        <button class="product__btn">Agregar al Carrito</button>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/250x200?text=Colonia+Fresca" alt="Colonia Fresca" class="product__image">
+                    <div class="product__info">
+                        <h3 class="product__name">Colonia Fresca</h3>
+                        <p class="product__price">$45</p>
+                        <button class="product__btn">Agregar al Carrito</button>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/250x200?text=Perfume+Nocturno" alt="Perfume Nocturno" class="product__image">
+                    <div class="product__info">
+                        <h3 class="product__name">Perfume Nocturno</h3>
+                        <p class="product__price">$80</p>
+                        <button class="product__btn">Agregar al Carrito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cart">
+        <div class="container">
+            <h2 class="cart__title">Carrito de Compras</h2>
+            <div class="cart__items">
+                <!-- Items del carrito se agregarán aquí -->
+            </div>
+            <div class="cart__total">Total: $0</div>
+        </div>
+    </section>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
